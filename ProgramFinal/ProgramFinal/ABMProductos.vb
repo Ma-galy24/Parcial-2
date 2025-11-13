@@ -44,7 +44,7 @@ Public Class ABMProductos
         End If
 
         Try
-            Dim pro As New Producto(0, TxtNombre.Text, precio, TxtCategoria.Text)
+            Dim pro As New Producto(TxtId.Text, TxtNombre.Text, precio, TxtCategoria.Text)
             pro.Agregar()
             MessageBox.Show("Producto agregado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information)
             CargarProductos()
@@ -109,7 +109,7 @@ Public Class ABMProductos
             Dim fila As DataGridViewRow = DgvProductos.Rows(e.RowIndex)
 
             TxtId.Text = fila.Cells("Id").Value.ToString()
-            TxtNombre.Text = fila.Cells("Nombre").Value.ToString()
+            TxtNombre.Text = fila.Cells("Producto").Value.ToString()
             TxtPrecio.Text = fila.Cells("Precio").Value.ToString()
             TxtCategoria.Text = fila.Cells("Categoria").Value.ToString()
             idOriginalProducto = CInt(fila.Cells("Id").Value)

@@ -42,117 +42,138 @@ Partial Class ABMClientes
         '
         Me.DgvClientes.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight
         Me.DgvClientes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.DgvClientes.Location = New System.Drawing.Point(273, 27)
+        Me.DgvClientes.Cursor = System.Windows.Forms.Cursors.Default
+        Me.DgvClientes.Location = New System.Drawing.Point(283, 25)
         Me.DgvClientes.Name = "DgvClientes"
         Me.DgvClientes.Size = New System.Drawing.Size(459, 184)
         Me.DgvClientes.TabIndex = 0
         '
         'BtnVolver
         '
+        Me.BtnVolver.BackColor = System.Drawing.Color.White
+        Me.BtnVolver.Cursor = System.Windows.Forms.Cursors.PanWest
+        Me.BtnVolver.Font = New System.Drawing.Font("Swis721 BT", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.BtnVolver.Location = New System.Drawing.Point(12, 12)
         Me.BtnVolver.Name = "BtnVolver"
-        Me.BtnVolver.Size = New System.Drawing.Size(68, 29)
+        Me.BtnVolver.Size = New System.Drawing.Size(90, 35)
         Me.BtnVolver.TabIndex = 1
-        Me.BtnVolver.Text = "Volver"
-        Me.BtnVolver.UseVisualStyleBackColor = True
+        Me.BtnVolver.Text = "VOLVER"
+        Me.BtnVolver.UseVisualStyleBackColor = False
         '
         'BtnAlta
         '
-        Me.BtnAlta.Location = New System.Drawing.Point(379, 241)
+        Me.BtnAlta.BackColor = System.Drawing.Color.Khaki
+        Me.BtnAlta.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnAlta.Font = New System.Drawing.Font("Times New Roman", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnAlta.Location = New System.Drawing.Point(380, 233)
         Me.BtnAlta.Name = "BtnAlta"
-        Me.BtnAlta.Size = New System.Drawing.Size(80, 30)
+        Me.BtnAlta.Size = New System.Drawing.Size(70, 35)
         Me.BtnAlta.TabIndex = 2
         Me.BtnAlta.Text = "ALTA"
-        Me.BtnAlta.UseVisualStyleBackColor = True
+        Me.BtnAlta.UseVisualStyleBackColor = False
         '
         'BtnBaja
         '
-        Me.BtnBaja.Location = New System.Drawing.Point(555, 241)
+        Me.BtnBaja.BackColor = System.Drawing.Color.Khaki
+        Me.BtnBaja.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnBaja.Font = New System.Drawing.Font("Times New Roman", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnBaja.Location = New System.Drawing.Point(543, 233)
         Me.BtnBaja.Name = "BtnBaja"
-        Me.BtnBaja.Size = New System.Drawing.Size(80, 30)
+        Me.BtnBaja.Size = New System.Drawing.Size(70, 35)
         Me.BtnBaja.TabIndex = 3
         Me.BtnBaja.Text = "BAJA"
-        Me.BtnBaja.UseVisualStyleBackColor = True
+        Me.BtnBaja.UseVisualStyleBackColor = False
         '
         'BtnModificar
         '
-        Me.BtnModificar.Location = New System.Drawing.Point(77, 241)
+        Me.BtnModificar.BackColor = System.Drawing.Color.DarkKhaki
+        Me.BtnModificar.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnModificar.Font = New System.Drawing.Font("Times New Roman", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnModificar.Location = New System.Drawing.Point(77, 233)
         Me.BtnModificar.Name = "BtnModificar"
-        Me.BtnModificar.Size = New System.Drawing.Size(80, 30)
+        Me.BtnModificar.Size = New System.Drawing.Size(100, 40)
         Me.BtnModificar.TabIndex = 4
         Me.BtnModificar.Text = "MODIFICAR"
-        Me.BtnModificar.UseVisualStyleBackColor = True
+        Me.BtnModificar.UseVisualStyleBackColor = False
         '
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(58, 82)
+        Me.Label1.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.Location = New System.Drawing.Point(61, 81)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(24, 13)
+        Me.Label1.Size = New System.Drawing.Size(31, 17)
         Me.Label1.TabIndex = 5
         Me.Label1.Text = "ID :"
         '
         'Label2
         '
         Me.Label2.AutoSize = True
+        Me.Label2.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label2.Location = New System.Drawing.Point(32, 118)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(50, 13)
+        Me.Label2.Size = New System.Drawing.Size(63, 17)
         Me.Label2.TabIndex = 6
         Me.Label2.Text = "Nombre :"
         '
         'Label3
         '
         Me.Label3.AutoSize = True
+        Me.Label3.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label3.Location = New System.Drawing.Point(27, 152)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(55, 13)
+        Me.Label3.Size = New System.Drawing.Size(66, 17)
         Me.Label3.TabIndex = 7
         Me.Label3.Text = "Telefono :"
         '
         'Label4
         '
         Me.Label4.AutoSize = True
+        Me.Label4.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.Location = New System.Drawing.Point(38, 189)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(44, 13)
+        Me.Label4.Size = New System.Drawing.Size(56, 17)
         Me.Label4.TabIndex = 8
         Me.Label4.Text = "Correo :"
         '
         'TxtId
         '
+        Me.TxtId.Font = New System.Drawing.Font("Verdana", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TxtId.Location = New System.Drawing.Point(105, 79)
         Me.TxtId.Name = "TxtId"
-        Me.TxtId.Size = New System.Drawing.Size(69, 20)
+        Me.TxtId.Size = New System.Drawing.Size(72, 23)
         Me.TxtId.TabIndex = 9
         '
         'TxtNombre
         '
+        Me.TxtNombre.Font = New System.Drawing.Font("Verdana", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TxtNombre.Location = New System.Drawing.Point(105, 115)
         Me.TxtNombre.Name = "TxtNombre"
-        Me.TxtNombre.Size = New System.Drawing.Size(100, 20)
+        Me.TxtNombre.Size = New System.Drawing.Size(109, 23)
         Me.TxtNombre.TabIndex = 10
         '
         'TxtTelefono
         '
+        Me.TxtTelefono.Font = New System.Drawing.Font("Verdana", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TxtTelefono.Location = New System.Drawing.Point(105, 149)
         Me.TxtTelefono.Name = "TxtTelefono"
-        Me.TxtTelefono.Size = New System.Drawing.Size(100, 20)
+        Me.TxtTelefono.Size = New System.Drawing.Size(125, 23)
         Me.TxtTelefono.TabIndex = 11
         '
         'TxtCorreo
         '
+        Me.TxtCorreo.Font = New System.Drawing.Font("Verdana", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TxtCorreo.Location = New System.Drawing.Point(105, 186)
         Me.TxtCorreo.Name = "TxtCorreo"
-        Me.TxtCorreo.Size = New System.Drawing.Size(122, 20)
+        Me.TxtCorreo.Size = New System.Drawing.Size(150, 23)
         Me.TxtCorreo.TabIndex = 12
         '
         'ABMClientes
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackColor = System.Drawing.Color.White
-        Me.ClientSize = New System.Drawing.Size(768, 298)
+        Me.BackColor = System.Drawing.Color.DarkSeaGreen
+        Me.ClientSize = New System.Drawing.Size(768, 289)
         Me.ControlBox = False
         Me.Controls.Add(Me.TxtCorreo)
         Me.Controls.Add(Me.TxtTelefono)

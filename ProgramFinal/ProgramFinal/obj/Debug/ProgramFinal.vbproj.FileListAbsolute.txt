@@ -94,3 +94,5 @@ D:\TRABAJOS TPS\Laboratorio de Programación\TP FINAL\VISUAL STUDIO - Net\Progra
 D:\TRABAJOS TPS\Laboratorio de Programación\TP FINAL\VISUAL STUDIO - Net\ProgramFinal\ProgramFinal\obj\Debug\ProgramFinal.BuscarProductos.resources
 D:\TRABAJOS TPS\Laboratorio de Programación\TP FINAL\VISUAL STUDIO - Net\ProgramFinal\ProgramFinal\obj\Debug\ProgramFinal.RegistrarVentas.resources
 E:\TRABAJOS TPS\Laboratorio de Programación\TP FINAL\VISUAL STUDIO - Net\ProgramFinal\ProgramFinal\obj\Debug\ProgramFinal.RegistrarVentas.resources
+E:\TRABAJOS TPS\Laboratorio de Programación\TP FINAL\VISUAL STUDIO - Net\ProgramFinal\ProgramFinal\obj\Debug\ProgramFinal.InformeXFecha.resources
+D:\TRABAJOS TPS\Laboratorio de Programación\TP FINAL\VISUAL STUDIO - Net\ProgramFinal\ProgramFinal\obj\Debug\ProgramFinal.InformeXFecha.resources

@@ -31,53 +31,69 @@ Partial Class Form1
         '
         'BtnABM
         '
-        Me.BtnABM.Location = New System.Drawing.Point(73, 53)
+        Me.BtnABM.BackColor = System.Drawing.Color.DarkSeaGreen
+        Me.BtnABM.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnABM.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnABM.ForeColor = System.Drawing.SystemColors.Desktop
+        Me.BtnABM.Location = New System.Drawing.Point(76, 41)
         Me.BtnABM.Name = "BtnABM"
         Me.BtnABM.Size = New System.Drawing.Size(200, 45)
         Me.BtnABM.TabIndex = 0
         Me.BtnABM.Text = "ABM de Clientes y Productos"
-        Me.BtnABM.UseVisualStyleBackColor = True
+        Me.BtnABM.UseVisualStyleBackColor = False
         '
         'BtnBuscardor
         '
-        Me.BtnBuscardor.Location = New System.Drawing.Point(73, 104)
+        Me.BtnBuscardor.BackColor = System.Drawing.Color.RosyBrown
+        Me.BtnBuscardor.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnBuscardor.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnBuscardor.Location = New System.Drawing.Point(76, 92)
         Me.BtnBuscardor.Name = "BtnBuscardor"
         Me.BtnBuscardor.Size = New System.Drawing.Size(200, 45)
         Me.BtnBuscardor.TabIndex = 1
         Me.BtnBuscardor.Text = "Buscadores con filtros"
-        Me.BtnBuscardor.UseVisualStyleBackColor = True
+        Me.BtnBuscardor.UseVisualStyleBackColor = False
         '
         'BtnRegistrar
         '
-        Me.BtnRegistrar.Location = New System.Drawing.Point(73, 155)
+        Me.BtnRegistrar.BackColor = System.Drawing.Color.Tan
+        Me.BtnRegistrar.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnRegistrar.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnRegistrar.Location = New System.Drawing.Point(76, 143)
         Me.BtnRegistrar.Name = "BtnRegistrar"
         Me.BtnRegistrar.Size = New System.Drawing.Size(200, 45)
         Me.BtnRegistrar.TabIndex = 2
         Me.BtnRegistrar.Text = "Registro de Ventas"
-        Me.BtnRegistrar.UseVisualStyleBackColor = True
+        Me.BtnRegistrar.UseVisualStyleBackColor = False
         '
         'BtnInformar
         '
-        Me.BtnInformar.Location = New System.Drawing.Point(73, 206)
+        Me.BtnInformar.BackColor = System.Drawing.Color.MediumAquamarine
+        Me.BtnInformar.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnInformar.Font = New System.Drawing.Font("Times New Roman", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnInformar.Location = New System.Drawing.Point(76, 194)
         Me.BtnInformar.Name = "BtnInformar"
         Me.BtnInformar.Size = New System.Drawing.Size(200, 45)
         Me.BtnInformar.TabIndex = 3
         Me.BtnInformar.Text = "Informe de Ventas por fecha"
-        Me.BtnInformar.UseVisualStyleBackColor = True
+        Me.BtnInformar.UseVisualStyleBackColor = False
         '
         'BtnSalir
         '
-        Me.BtnSalir.Location = New System.Drawing.Point(130, 257)
+        Me.BtnSalir.BackColor = System.Drawing.Color.White
+        Me.BtnSalir.Font = New System.Drawing.Font("Swis721 BlkOul BT", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnSalir.Location = New System.Drawing.Point(133, 245)
         Me.BtnSalir.Name = "BtnSalir"
         Me.BtnSalir.Size = New System.Drawing.Size(80, 30)
         Me.BtnSalir.TabIndex = 4
         Me.BtnSalir.Text = "SALIR"
-        Me.BtnSalir.UseVisualStyleBackColor = True
+        Me.BtnSalir.UseVisualStyleBackColor = False
         '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.BackColor = System.Drawing.Color.White
         Me.ClientSize = New System.Drawing.Size(344, 310)
         Me.ControlBox = False
         Me.Controls.Add(Me.BtnSalir)

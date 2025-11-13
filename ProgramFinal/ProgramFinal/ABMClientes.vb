@@ -94,7 +94,7 @@ Public Class ABMClientes
             Dim fila As DataGridViewRow = DgvClientes.Rows(e.RowIndex)
 
             TxtId.Text = fila.Cells("Id").Value.ToString()
-            TxtNombre.Text = fila.Cells("Nombre").Value.ToString()
+            TxtNombre.Text = fila.Cells("Cliente").Value.ToString()
             TxtTelefono.Text = fila.Cells("Telefono").Value.ToString()
             TxtCorreo.Text = fila.Cells("Correo").Value.ToString()
 

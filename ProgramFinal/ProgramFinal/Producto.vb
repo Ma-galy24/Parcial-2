@@ -69,7 +69,7 @@ Public Class Producto
         Try
             Using con As New MySqlConnection(connectionString)
                 con.Open()
-                Dim sql As String = "SELECT Id, Nombre, Precio, Categoria FROM productos"
+                Dim sql As String = "SELECT Id, Producto, Precio, Categoria FROM productos"
                 Using cmd As New MySqlCommand(sql, con)
                     Using da As New MySqlDataAdapter(cmd)
                         da.Fill(tabla)
@@ -86,9 +86,10 @@ Public Class Producto
         Try
             Using con As New MySqlConnection(connectionString)
                 con.Open()
-                Dim sql As String = "INSERT INTO productos (Nombre, Precio, Categoria) VALUES (@Nombre, @Precio, @Categoria)"
+                Dim sql As String = "INSERT INTO productos (Id, Producto, Precio, Categoria) VALUES (@Id, @Producto, @Precio, @Categoria)"
                 Using cmd As New MySqlCommand(sql, con)
-                    cmd.Parameters.AddWithValue("@Nombre", _nombre)
+                    cmd.Parameters.AddWithValue("@Id", _id)
+                    cmd.Parameters.AddWithValue("@Producto", _nombre)
                     cmd.Parameters.AddWithValue("@Precio", _precio)
                     cmd.Parameters.AddWithValue("@Categoria", _categoria)
                     cmd.ExecuteNonQuery()
@@ -107,11 +108,11 @@ Public Class Producto
             Using con As New MySqlConnection(connectionString)
                 con.Open()
 
-                Dim sql As String = "UPDATE productos SET Id=@IdNuevo, Nombre=@Nombre, Precio=@Precio, Categoria=@Categoria WHERE Id=@IdOriginal"
+                Dim sql As String = "UPDATE productos SET Id=@IdNuevo, Producto=@Producto, Precio=@Precio, Categoria=@Categoria WHERE Id=@IdOriginal"
 
                 Using cmd As New MySqlCommand(sql, con)
                     cmd.Parameters.AddWithValue("@IdNuevo", _id)
-                    cmd.Parameters.AddWithValue("@Nombre", _nombre)
+                    cmd.Parameters.AddWithValue("@Producto", _nombre)
                     cmd.Parameters.AddWithValue("@Precio", _precio)
                     cmd.Parameters.AddWithValue("@Categoria", _categoria)
                     cmd.Parameters.AddWithValue("@IdOriginal", _idOriginal)
@@ -144,7 +145,7 @@ Public Class Producto
             Using con As New MySqlConnection(connectionString)
                 con.Open()
                 Dim sql As String = "SELECT * FROM productos " &
-                                    "WHERE Nombre LIKE @filtro OR Precio LIKE @filtro OR Categoria LIKE @filtro"
+                                    "WHERE Categoria LIKE @filtro"
                 Using cmd As New MySqlCommand(sql, con)
                     cmd.Parameters.AddWithValue("@filtro", "%" & filtro & "%")
                     Using da As New MySqlDataAdapter(cmd)
@@ -156,5 +157,9 @@ Public Class Producto
             Throw New Exception("Error al buscar productos: " & ex.Message)
         End Try
         Return tabla
+    End Function
+
+    Public Function Actualizar() As DataTable
+        Return ObtenerTodos()
     End Function
 End Class

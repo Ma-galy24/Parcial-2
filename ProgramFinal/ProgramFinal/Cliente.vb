@@ -6,7 +6,6 @@ Public Class Cliente
     Private _telefono As String
     Private _correo As String
     Private _idOriginal As Integer
-
     Private connectionString As String = "server=localhost;user id=root;password=;database=bd-ventas"
 
     Public Property Id As Integer
@@ -86,15 +85,14 @@ Public Class Cliente
         Try
             Using con As New MySqlConnection(connectionString)
                 con.Open()
-                ' En el alta, no se pasa el ID si es autoincremental
-                Dim sql As String = "INSERT INTO clientes (Nombre, Telefono, Correo) VALUES (@Nombre, @Telefono, @Correo)"
+                Dim sql As String = "INSERT INTO clientes (Id, Cliente, Telefono, Correo) VALUES (@Id, @Cliente, @Telefono, @Correo)"
                 Using cmd As New MySqlCommand(sql, con)
-                    cmd.Parameters.AddWithValue("@Nombre", _nombre)
+                    cmd.Parameters.AddWithValue("@Id", _id)
+                    cmd.Parameters.AddWithValue("@Cliente", _nombre)
                     cmd.Parameters.AddWithValue("@Telefono", _telefono)
                     cmd.Parameters.AddWithValue("@Correo", _correo)
                     cmd.ExecuteNonQuery()
 
-                    ' Obtener el ID generado automáticamente
                     cmd.CommandText = "SELECT LAST_INSERT_ID()"
                     _id = Convert.ToInt32(cmd.ExecuteScalar())
                 End Using
@@ -109,11 +107,11 @@ Public Class Cliente
             Using con As New MySqlConnection(connectionString)
                 con.Open()
 
-                Dim sql As String = "UPDATE clientes SET Id=@IdNuevo, Nombre=@Nombre, Telefono=@Telefono, Correo=@Correo WHERE Id=@IdOriginal"
+                Dim sql As String = "UPDATE clientes SET Id=@IdNuevo, Cliente=@Cliente, Telefono=@Telefono, Correo=@Correo WHERE Id=@IdOriginal"
 
                 Using cmd As New MySqlCommand(sql, con)
                     cmd.Parameters.AddWithValue("@IdNuevo", _id)
-                    cmd.Parameters.AddWithValue("@Nombre", _nombre)
+                    cmd.Parameters.AddWithValue("@Cliente", _nombre)
                     cmd.Parameters.AddWithValue("@Telefono", _telefono)
                     cmd.Parameters.AddWithValue("@Correo", _correo)
                     cmd.Parameters.AddWithValue("@IdOriginal", _idOriginal)
@@ -145,7 +143,7 @@ Public Class Cliente
             Using con As New MySqlConnection(connectionString)
                 con.Open()
                 Dim sql As String = "SELECT * FROM clientes " &
-                                    "WHERE Nombre LIKE @filtro OR Telefono LIKE @filtro OR Correo LIKE @filtro"
+                                    "WHERE Cliente LIKE @filtro"
                 Using cmd As New MySqlCommand(sql, con)
                     cmd.Parameters.AddWithValue("@filtro", "%" & filtro & "%")
                     Using da As New MySqlDataAdapter(cmd)
@@ -157,5 +155,8 @@ Public Class Cliente
             Throw New Exception("Error al buscar clientes: " & ex.Message)
         End Try
         Return tabla
+    End Function
+    Public Function Actualizar() As DataTable
+        Return ObtenerTodos()
     End Function
 End Class

@@ -3,68 +3,80 @@
   "WorkspaceRootPath": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|d:\\trabajos tps\\laboratorio de programaci\u00F3n\\tp final\\visual studio - net\\programfinal\\programfinal\\abmproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\abmproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\abmclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\abmclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|d:\\trabajos tps\\laboratorio de programaci\u00F3n\\tp final\\visual studio - net\\programfinal\\programfinal\\registrarventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\registrarventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\abmclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\abmclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\ventasitems.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\ventasitems.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\registrarventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\registrarventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\registrarventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\registrarventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\conexionbd.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\conexionbd.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\abmclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\abmclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\producto.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\producto.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\abmproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\abmproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\informexfecha.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\informexfecha.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\buscarclientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\abmproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\abmproductos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\ventasitems.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\ventasitems.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\informexfecha.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\informexfecha.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\programfinal\\conexionbd.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{0DCF2758-7DA1-4491-BB03-63EAF28501E4}|ProgramFinal\\ProgramFinal.vbproj|solutionrelative:programfinal\\conexionbd.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -74,11 +86,108 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 0,
+              "Title": "ABMClientes.vb [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\ABMClientes.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb [Dise\u00F1o]",
+              "RelativeToolTip": "ProgramFinal\\ABMClientes.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-29T23:12:45.255Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ABMClientes.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\ABMClientes.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb",
+              "RelativeToolTip": "ProgramFinal\\ABMClientes.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-29T23:12:45.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegistrarVentas.vb [Design]",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\RegistrarVentas.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb [Design]",
+              "RelativeToolTip": "ProgramFinal\\RegistrarVentas.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T23:17:11.959Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrarVentas.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\RegistrarVentas.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb",
+              "RelativeToolTip": "ProgramFinal\\RegistrarVentas.vb",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAIwG4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T23:17:36.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ventas.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ventas.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Ventas.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ventas.vb",
+              "RelativeToolTip": "ProgramFinal\\Ventas.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T23:16:24.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Form1.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
+              "RelativeToolTip": "ProgramFinal\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-29T23:12:45.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Form1.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "ProgramFinal\\Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-11T00:46:42.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cliente.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Cliente.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\Cliente.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Cliente.vb",
+              "RelativeToolTip": "ProgramFinal\\Cliente.vb",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowFcAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-29T23:12:44.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "ConexionBD.vb",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ConexionBD.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\ConexionBD.vb",
@@ -90,125 +199,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Form1.vb",
-              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
-              "RelativeDocumentMoniker": "ProgramFinal\\Form1.vb",
-              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Form1.vb",
-              "RelativeToolTip": "ProgramFinal\\Form1.vb",
-              "ViewState": "AgIAABEAAAAAAAAAAAArwBkAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-10-29T23:12:45.25Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ABMClientes.vb [Dise\u00F1o]",
-              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb",
-              "RelativeDocumentMoniker": "ProgramFinal\\ABMClientes.vb",
-              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb [Dise\u00F1o]",
-              "RelativeToolTip": "ProgramFinal\\ABMClientes.vb [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-10-29T23:12:45.255Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ABMClientes.vb",
-              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb",
-              "RelativeDocumentMoniker": "ProgramFinal\\ABMClientes.vb",
-              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMClientes.vb",
-              "RelativeToolTip": "ProgramFinal\\ABMClientes.vb",
-              "ViewState": "AgIAABoAAAAAAAAAAAAwwAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-10-29T23:12:45.256Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "RegistrarVentas.vb [Dise\u00F1o]",
-              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb",
-              "RelativeDocumentMoniker": "ProgramFinal\\RegistrarVentas.vb",
-              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb [Dise\u00F1o]",
-              "RelativeToolTip": "ProgramFinal\\RegistrarVentas.vb [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-11-04T23:17:11.959Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Cliente.vb",
-              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Cliente.vb",
-              "RelativeDocumentMoniker": "ProgramFinal\\Cliente.vb",
-              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Cliente.vb",
-              "RelativeToolTip": "ProgramFinal\\Cliente.vb",
-              "ViewState": "AgIAADwAAAAAAAAAAAAQwBsAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-10-29T23:12:44.511Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 6,
               "Title": "Producto.vb",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Producto.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\Producto.vb",
               "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Producto.vb",
               "RelativeToolTip": "ProgramFinal\\Producto.vb",
-              "ViewState": "AgIAAIkAAAAAAAAAAAAswB0AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAYwHIAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-10-29T23:22:05.623Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Ventas.vb",
-              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ventas.vb",
-              "RelativeDocumentMoniker": "ProgramFinal\\Ventas.vb",
-              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\Ventas.vb",
-              "RelativeToolTip": "ProgramFinal\\Ventas.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-11-04T23:16:24.742Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 3,
               "Title": "VentasItems.vb",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\VentasItems.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\VentasItems.vb",
               "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\VentasItems.vb",
               "RelativeToolTip": "ProgramFinal\\VentasItems.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-11-04T23:16:32.924Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
               "Title": "ABMProductos.vb [Dise\u00F1o]",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMProductos.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\ABMProductos.vb",
               "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMProductos.vb [Dise\u00F1o]",
               "RelativeToolTip": "ProgramFinal\\ABMProductos.vb [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-10-29T23:12:45.257Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-10-29T23:12:45.257Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "ABMProductos.vb",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMProductos.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\ABMProductos.vb",
               "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\ABMProductos.vb",
               "RelativeToolTip": "ProgramFinal\\ABMProductos.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-10-29T23:12:45.257Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 13,
               "Title": "BuscarClientes.vb [Dise\u00F1o]",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\BuscarClientes.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\BuscarClientes.vb",
@@ -219,50 +257,61 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "BuscarClientes.vb",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\BuscarClientes.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\BuscarClientes.vb",
               "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\BuscarClientes.vb",
               "RelativeToolTip": "ProgramFinal\\BuscarClientes.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAUAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-11-04T23:18:46.119Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "BuscarProductos.vb [Dise\u00F1o]",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\BuscarProductos.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\BuscarProductos.vb",
               "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\BuscarProductos.vb [Dise\u00F1o]",
               "RelativeToolTip": "ProgramFinal\\BuscarProductos.vb [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-11-04T23:18:27.113Z"
+              "WhenOpened": "2025-11-11T01:10:36.194Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "BuscarProductos.vb",
               "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\BuscarProductos.vb",
               "RelativeDocumentMoniker": "ProgramFinal\\BuscarProductos.vb",
               "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\BuscarProductos.vb",
               "RelativeToolTip": "ProgramFinal\\BuscarProductos.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA2wAIAAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-11-04T23:18:37.693Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "RegistrarVentas.vb",
-              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb",
-              "RelativeDocumentMoniker": "ProgramFinal\\RegistrarVentas.vb",
-              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\RegistrarVentas.vb",
-              "RelativeToolTip": "ProgramFinal\\RegistrarVentas.vb",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAAAE4AAAAIAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "InformeXFecha.vb [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\InformeXFecha.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\InformeXFecha.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\InformeXFecha.vb [Dise\u00F1o]",
+              "RelativeToolTip": "ProgramFinal\\InformeXFecha.vb [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2025-11-04T23:17:36.943Z"
+              "WhenOpened": "2025-11-11T00:47:26.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InformeXFecha.vb",
+              "DocumentMoniker": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\InformeXFecha.vb",
+              "RelativeDocumentMoniker": "ProgramFinal\\InformeXFecha.vb",
+              "ToolTip": "D:\\TRABAJOS TPS\\Laboratorio de Programaci\u00F3n\\TP FINAL\\VISUAL STUDIO - Net\\ProgramFinal\\ProgramFinal\\InformeXFecha.vb",
+              "RelativeToolTip": "ProgramFinal\\InformeXFecha.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-11T00:47:28.618Z"
             }
           ]
         }

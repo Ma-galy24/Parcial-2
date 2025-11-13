@@ -1,8 +1,7 @@
 ﻿Imports MySql.Data.MySqlClient
 
 Public Class Ventas
-    Public Property IdVenta As Integer
-    Public Property IdCliente As Integer
+    Public Property NombreCliente As String
     Public Property Fecha As Date
     Public Property Total As Decimal
 
@@ -14,28 +13,68 @@ Public Class Ventas
             Dim trans As MySqlTransaction = con.BeginTransaction()
 
             Try
-                Dim cmdVenta As New MySqlCommand("INSERT INTO ventas (Id_Cliente, Fecha, Total) VALUES (@idCliente, @fecha, @total); SELECT LAST_INSERT_ID();", con, trans)
-                cmdVenta.Parameters.AddWithValue("@idCliente", IdCliente)
-                cmdVenta.Parameters.AddWithValue("@fecha", Fecha)
-                cmdVenta.Parameters.AddWithValue("@total", Total)
+                Dim queryVenta As String =
+                    "INSERT INTO ventas (Cliente, Fecha, Total) " &
+                    "VALUES (@Cliente, @Fecha, @Total); SELECT LAST_INSERT_ID();"
+
+                Dim cmdVenta As New MySqlCommand(queryVenta, con, trans)
+                cmdVenta.Parameters.AddWithValue("@Cliente", NombreCliente)
+                cmdVenta.Parameters.AddWithValue("@Fecha", Fecha)
+                cmdVenta.Parameters.AddWithValue("@Total", Total)
 
                 Dim idVenta As Integer = Convert.ToInt32(cmdVenta.ExecuteScalar())
 
                 For Each item As VentasItems In listaItems
-                    Dim cmdDet As New MySqlCommand("INSERT INTO ventasitems (IDVenta, IDProducto, Cantidad, PrecioUnitario, PrecioTotal) VALUES (@idVenta, @idProducto, @cantidad, @precioUnitario, @precioTotal)", con, trans)
-                    cmdDet.Parameters.AddWithValue("@idVenta", idVenta)
-                    cmdDet.Parameters.AddWithValue("@idProducto", item.IdProducto)
-                    cmdDet.Parameters.AddWithValue("@cantidad", item.Cantidad)
-                    cmdDet.Parameters.AddWithValue("@precioUnitario", item.PrecioUnitario)
-                    cmdDet.Parameters.AddWithValue("@precioTotal", item.PrecioTotal)
+                    Dim queryDetalle As String =
+                        "INSERT INTO ventasitems (Producto, Cantidad, PrecioUnitario, PrecioTotal) " &
+                        "VALUES (@Producto, @Cantidad, @PrecioUnitario, @PrecioTotal)"
+
+                    Dim cmdDet As New MySqlCommand(queryDetalle, con, trans)
+                    cmdDet.Parameters.AddWithValue("@Producto", item.NombreProducto)
+                    cmdDet.Parameters.AddWithValue("@Cantidad", item.Cantidad)
+                    cmdDet.Parameters.AddWithValue("@PrecioUnitario", item.PrecioUnitario)
+                    cmdDet.Parameters.AddWithValue("@PrecioTotal", item.PrecioTotal)
                     cmdDet.ExecuteNonQuery()
                 Next
 
                 trans.Commit()
+
             Catch ex As Exception
                 trans.Rollback()
-                Throw New Exception("Error al registrar venta: " & ex.Message)
+                Throw New Exception("Error al registrar la venta: " & ex.Message)
             End Try
         End Using
     End Sub
+
+    Public Function ObtenerPorFechas(fechaInicio As Date, fechaFin As Date) As DataTable
+        Dim dt As New DataTable()
+
+        Try
+            Using con As New MySqlConnection(connectionString)
+                con.Open()
+
+                Dim query As String =
+                "SELECT v.Id, c.Cliente AS NombreCliente, v.Fecha, v.Total " &
+                "FROM ventas v " &
+                "INNER JOIN clientes c ON v.Cliente = c.Id " &
+                "WHERE v.Fecha BETWEEN @Inicio AND @Fin " &
+                "ORDER BY v.Fecha ASC"
+
+                Dim cmd As New MySqlCommand(query, con)
+                cmd.Parameters.AddWithValue("@Inicio", fechaInicio)
+                cmd.Parameters.AddWithValue("@Fin", fechaFin)
+
+                Dim da As New MySqlDataAdapter(cmd)
+                da.Fill(dt)
+            End Using
+
+        Catch ex As Exception
+            MessageBox.Show("Error al obtener ventas: " & ex.Message,
+                        "Error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+
+        Return dt
+    End Function
+
 End Class
+
